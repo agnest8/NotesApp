@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Notes App</string>
+    <string name="create_note">Create note</string>
+    <string name="delete_note">Delete note</string>
+</resources>
